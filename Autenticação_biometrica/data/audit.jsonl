@@ -1,0 +1,20 @@
+{"ts": "2025-11-02T11:39:54", "user": "saady adair crispim", "action": "LOGIN_OK", "detail": "uid=1"}
+{"ts": "2025-11-02T11:58:05", "user": "saady adair crispim", "action": "LOGIN_OK", "detail": "uid=1"}
+{"ts": "2025-11-02T11:58:22", "user": "saady adair crispim", "action": "LOGIN_OK", "detail": "uid=1"}
+{"ts": "2025-11-02T11:59:14", "user": "saady adair crispim", "action": "LOGIN_OK", "detail": "uid=1"}
+{"ts": "2025-11-02T12:04:52", "user": "saady adair crispim", "action": "LOGIN_OK", "detail": "uid=1"}
+{"ts": "2025-11-02T12:05:05", "user": "-", "action": "LOGIN_FAIL", "detail": "votes={0: 9}"}
+{"ts": "2025-11-02T12:05:38", "user": "saady adair crispim", "action": "LOGIN_OK", "detail": "uid=1"}
+{"ts": "2025-11-02T12:05:48", "user": "aldair", "action": "LOGIN_OK", "detail": "uid=2"}
+{"ts": "2025-11-02T12:32:06", "user": "saadu dsvhjb", "action": "LOGIN_OK", "detail": "uid=3"}
+{"ts": "2025-11-02T12:32:34", "user": "aldair", "action": "LOGIN_OK", "detail": "uid=2"}
+{"ts": "2025-11-02T12:34:14", "user": "saady", "action": "LOGIN_OK", "detail": "uid=5"}
+{"ts": "2025-11-02T12:36:46", "user": "saady", "action": "LOGIN_OK", "detail": "uid=5"}
+{"ts": "2025-11-02T12:39:53", "user": "sim", "action": "LOGIN_OK", "detail": "uid=6"}
+{"ts": "2025-11-02T12:40:37", "user": "Sistema", "action": "LOGIN_FAIL", "detail": "Sem frames válidos"}
+{"ts": "2025-11-02T12:40:40", "user": "Sistema", "action": "LOGIN_FAIL", "detail": "Sem frames válidos"}
+{"ts": "2025-11-02T13:04:59", "user": "a", "action": "LOGIN_OK", "detail": "uid=6"}
+{"ts": "2025-11-03T16:12:25", "user": "a", "action": "LOGIN_OK", "detail": "uid=7"}
+{"ts": "2025-11-03T16:22:34", "user": "Sistema", "action": "LOGIN_FAIL", "detail": "votes={1: 7}"}
+{"ts": "2025-11-03T16:22:44", "user": "a", "action": "LOGIN_OK", "detail": "uid=7"}
+{"ts": "2025-11-03T17:14:12", "user": "Sistema", "action": "LOGIN_FAIL", "detail": "Sem frames válidos"}

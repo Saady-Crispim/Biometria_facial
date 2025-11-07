@@ -1,0 +1,34 @@
+{
+  "propriedades": [
+    {
+      "id": 2,
+      "nome_propriedade": "Sítio Verde",
+      "proprietario": "Maria Santos",
+      "municipio": "Campinas",
+      "estado": "SP",
+      "area_hectares": 75.2,
+      "nivel_informacao": 2,
+      "agrotoxicos_proibidos": "Paraquat",
+      "impacto_ambiental": "Médio",
+      "data_inspecao": "2024-02-20",
+      "status": "Ativa",
+      "criado_por_id": 0,
+      "criado_por_nome": "seed"
+    },
+    {
+      "id": 3,
+      "nome_propriedade": "Fazenda Grande",
+      "proprietario": "Pedro Costa",
+      "municipio": "Sorocaba",
+      "estado": "SP",
+      "area_hectares": 300.0,
+      "nivel_informacao": 3,
+      "agrotoxicos_proibidos": "DDT, Paraquat",
+      "impacto_ambiental": "Alto",
+      "data_inspecao": "2024-03-10",
+      "status": "Suspensa",
+      "criado_por_id": 0,
+      "criado_por_nome": "seed"
+    }
+  ]
+}

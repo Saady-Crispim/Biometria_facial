@@ -1,0 +1,20 @@
+{
+  "usuarios": [
+    {
+      "id": 6,
+      "nome": "a",
+      "email": "n",
+      "cargo": "c",
+      "nivel_acesso": 3,
+      "data_registro": "2025-11-02 13:04:49.795020"
+    },
+    {
+      "id": 7,
+      "nome": "a",
+      "email": "va",
+      "cargo": "asd",
+      "nivel_acesso": 3,
+      "data_registro": "2025-11-03 16:12:22.071348"
+    }
+  ]
+}
